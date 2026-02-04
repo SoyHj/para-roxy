@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #f8c8dc; /* rosa pastel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Pacifico', cursive;
+}
+
+/* CONTENEDOR GENERAL */
+.content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+/* TEXTO */
+h1 {
+    color: #c70039;
+    font-size: 3rem;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+
+/* GIF CENTRADO */
+.center-gif {
+    width: 350px;
+    height: 256px;
+    object-fit: contain;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none; /* no estorba los clics */
+}
+
+/* BOTONES */
+button {
+    padding: 15px 40px;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    position: absolute;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+/* SI */
+#yes {
+    background-color: #4CAF50;
+    color: white;
+    left: 50%;
+    top: 65%;
+    transform: translate(-120%, -50%);
+}
+
+#yes:hover {
+    background-color: #66d36e;
+    transform: translate(-120%, -50%) scale(1.1);
+}
+
+/* NO */
+#no {
+    background-color: #e74c3c;
+    color: white;
+    left: 50%;
+    top: 65%;
+    transform: translate(20%, -50%);
+}
+
+#no:hover {
+    background-color: #ff6b5a;
+}
+
+/* SACUDIDA BRUSCA */
+@keyframes shake {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    25% { transform: translate(-8px, 8px) rotate(-6deg); }
+    50% { transform: translate(8px, -8px) rotate(6deg); }
+    75% { transform: translate(-8px, -8px) rotate(-6deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+.shake {
+    animation: shake 0.2s;
+}
